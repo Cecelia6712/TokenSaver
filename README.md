@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📉 TokenSaver
+#  TokenSaver
 
 **An Intelligent Context Compression Engine for LLMs.**
 **专为大语言模型设计的智能上下文压缩引擎。**
@@ -18,7 +18,7 @@
 
 ---
 
-## 💡 为什么需要 TokenSaver？
+##  为什么需要 TokenSaver？
 
 在处理长文档（如学术 PDF、大型源码库）时，LLM 的上下文窗口不仅昂贵，而且充斥着**格式噪声**（排版空格、页眉页脚、重复目录、无用注释）。
 
@@ -28,19 +28,20 @@
 
 ---
 
-## ✨ 核心特性
+## 核心特性
 
-- 🧩 **插件化架构 (Plugin Architecture)**：基于 `Extractor` 与 `Processor` 双核驱动，高内聚低耦合。
-- 📄 **PDF 深度清洗**：独创长串目录去重、页眉页脚剔除与断行合并算法，无缝拼接破碎公式。
-- 💻 **Code Minifier**：智能识别代码结构，保护字符串字面量，极限剥离注释与缩进。
-- 📊 **精准 Token 审计**：底层接入 OpenAI `tiktoken` 分词器，实时生成压缩报告。
-- 🐳 **容器化部署**：原生支持 Docker，一键推送到任何云服务器。
+-  **插件化架构 (Plugin Architecture)**：基于 `Extractor` 与 `Processor` 双核驱动，高内聚低耦合。
+-  **PDF 深度清洗**：独创长串目录去重、页眉页脚剔除与断行合并算法，无缝拼接破碎公式。
+-  **Code Minifier**：智能识别代码结构，保护字符串字面量，极限剥离注释与缩进。
+-  **精准 Token 审计**：底层接入 OpenAI `tiktoken` 分词器，实时生成压缩报告。
+-  **容器化部署**：原生支持 Docker，一键推送到任何云服务器。
 
 ---
 
-## 📸 界面预览 (Screenshots)
+##  界面预览 (Screenshots)
 
-*(在这里插入你那张 26.3% 节省率的网页截图！)*
+<img width="1736" height="1469" alt="img_1" src="https://github.com/user-attachments/assets/cff2ab54-0a27-4c70-851e-0509a05a5eb5" />
+
 
 ---
 
