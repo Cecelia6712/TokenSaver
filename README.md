@@ -45,7 +45,7 @@
 
 ---
 
-## 🚀 快速开始 (Quick Start)
+##  快速开始 (Quick Start)
 
 ### 本地运行 (Local Deployment)
 
